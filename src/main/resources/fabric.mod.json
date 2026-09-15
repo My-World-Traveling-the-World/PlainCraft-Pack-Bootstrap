@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "plaincraft_pack_bootstrap",
+  "version": "${version}",
+  "name": "PlainCraft Pack Bootstrap",
+  "description": "Ships pack-owned client files (MineMenu menu.json, Iris shader settings) inside the mod jar and restores any that are missing during preLaunch, before MineMenu can overwrite them.",
+  "authors": ["PlainCraft"],
+  "environment": "client",
+  "entrypoints": {
+    "preLaunch": [
+      "local.plaincraft.packbootstrap.PackBootstrap"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "1.21.1",
+    "java": ">=21"
+  }
+}

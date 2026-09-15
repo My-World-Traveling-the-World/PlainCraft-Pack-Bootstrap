@@ -1,0 +1,9 @@
+# payload 是要【按字节原样释放给玩家】的资源：
+# menu.json 是 MineMenu 解析的 JSON，photon_v1.3b.zip.txt 是 Iris 读写的设置文件。
+# 必须禁止 git 的行尾转换，否则 checkout 后字节内容与整合包原文件不一致。
+src/main/resources/payload/** -text
+
+# 其余文本文件统一 LF 入库，避免跨机器换行差异干扰 diff。
+* text=auto eol=lf
+*.bat text eol=crlf
+*.jar binary

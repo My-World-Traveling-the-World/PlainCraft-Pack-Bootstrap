@@ -1,0 +1,242 @@
+{
+  "1": {},
+  "2": {
+    "0": {
+      "title": "返回上一级菜单",
+      "icon": {
+        "stack": "{count:1,id:\"galosphere:glow_flare\"}"
+      },
+      "action": {
+        "category": "main"
+      }
+    },
+    "1": {
+      "title": "切换伤害HUD",
+      "icon": {
+        "stack": "{count:1,id:\"minecraft:iron_axe\"}"
+      },
+      "action": {
+        "key": {
+          "key": "key.damage_engine.toggle_hud",
+          "toggle": false
+        }
+      }
+    },
+    "2": {
+      "title": "打开点歌界面",
+      "icon": {
+        "stack": "{count:1,id:\"minecraft:music_disc_otherside\"}"
+      },
+      "action": {
+        "key": {
+          "key": "music_hud.open_main",
+          "toggle": false
+        }
+      }
+    },
+    "3": {
+      "title": "打开阡陌交通地图",
+      "icon": {
+        "stack": "{count:1,id:\"supplementaries:regions_unexplored/way_sign_alpha\"}"
+      },
+      "action": {
+        "key": {
+          "key": "key.roadweaver.open_map",
+          "toggle": false
+        }
+      }
+    },
+    "4": {
+      "title": "打开背包管理界面",
+      "icon": {
+        "stack": "{count:1,id:\"backpacked:backpack_dock\"}"
+      },
+      "action": {
+        "key": {
+          "key": "key.backpacked.open_management",
+          "toggle": false
+        }
+      }
+    },
+    "5": {
+      "title": "切换第三人称相机重心",
+      "icon": {
+        "stack": "{count:1,id:\"exposure:camera\"}"
+      },
+      "action": {
+        "key": {
+          "key": "key.leawind_third_person.toggle_side",
+          "toggle": false
+        }
+      }
+    },
+    "6": {
+      "title": "打开宠物名录",
+      "icon": {
+        "stack": "{count:1,id:\"friendsforlife:collar\"}"
+      },
+      "action": {
+        "key": {
+          "key": "key.friendsforlife.open_book",
+          "toggle": false
+        }
+      }
+    },
+    "7": {
+      "title": "吐口水",
+      "icon": {
+        "stack": "{count:1,id:\"minecraft:trader_llama_spawn_egg\"}"
+      },
+      "action": {
+        "key": {
+          "key": "key.spittingimage.spit",
+          "toggle": false
+        }
+      }
+    },
+    "8": {
+      "title": "打开手动chunky菜单",
+      "icon": {
+        "stack": "{count:1,id:\"minecraft:grass_block\"}"
+      },
+      "action": {
+        "key": {
+          "key": "key.plaincraft-chunky-autogen.open_manual_screen",
+          "toggle": false
+        }
+      }
+    },
+    "9": {
+      "title": "打开食物簿",
+      "icon": {
+        "stack": "{count:1,id:\"minecraft:cake\"}"
+      },
+      "action": {
+        "key": {
+          "key": "key.sol2f.open_food_book",
+          "toggle": false
+        }
+      }
+    }
+  },
+  "3": {},
+  "main": {
+    "0": {
+      "title": "打开下一级菜单",
+      "icon": {
+        "stack": "{count:1,id:\"minecraft:hopper\"}"
+      },
+      "action": {
+        "category": "2"
+      }
+    },
+    "1": {
+      "title": "打开笔记",
+      "icon": {
+        "stack": "{count:1,id:\"minecraft:written_book\"}"
+      },
+      "action": {
+        "key": {
+          "key": "key.openNotes",
+          "toggle": false
+        }
+      }
+    },
+    "2": {
+      "title": "切换自动拾取/手动拾取",
+      "icon": {
+        "stack": "{count:1,id:\"minecraft:chest\"}"
+      },
+      "action": {
+        "key": {
+          "key": "key.better_looting.toggle_auto",
+          "toggle": false
+        }
+      }
+    },
+    "3": {
+      "title": "标记地点",
+      "icon": {
+        "stack": "{count:1,id:\"minecraft:nether_star\"}"
+      },
+      "action": {
+        "key": {
+          "key": "key.pingwheel.ping_location",
+          "toggle": false
+        }
+      }
+    },
+    "4": {
+      "title": "切换动态HUD",
+      "icon": {
+        "stack": "{count:1,id:\"artifacts:scarf_of_invisibility\"}"
+      },
+      "action": {
+        "key": {
+          "key": "key.autohud.toggle-hud",
+          "toggle": false
+        }
+      }
+    },
+    "5": {
+      "title": "背包",
+      "icon": {
+        "stack": "{count:1,id:\"backpacked:backpack\"}"
+      },
+      "action": {
+        "key": {
+          "key": "key.backpacked.open_backpack",
+          "toggle": false
+        }
+      }
+    },
+    "6": {
+      "title": "放置物品",
+      "icon": {
+        "stack": "{count:1,id:\"minecraft:diamond\"}"
+      },
+      "action": {
+        "key": {
+          "key": "key.ipla.place_item_key",
+          "toggle": false
+        }
+      }
+    },
+    "7": {
+      "title": "切换自动爬坡",
+      "icon": {
+        "stack": "{count:1,id:\"minecraft:polished_tuff_stairs\"}"
+      },
+      "action": {
+        "key": {
+          "key": "key.stepup.toggle",
+          "toggle": false
+        }
+      }
+    },
+    "8": {
+      "title": "打开任务书",
+      "icon": {
+        "stack": "{count:1,id:\"ftbquests:book\"}"
+      },
+      "action": {
+        "key": {
+          "key": "key.ftbquests.quests",
+          "toggle": false
+        }
+      }
+    },
+    "9": {
+      "title": "检视武器",
+      "icon": {
+        "stack": "{count:1,id:\"minecraft:diamond_sword\"}"
+      },
+      "action": {
+        "key": {
+          "key": "key.punchy.inspect",
+          "toggle": false
+        }
+      }
+    }
+  }
+}
