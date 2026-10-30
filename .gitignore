@@ -6,3 +6,4 @@ out/
 bin/
 *.jar
 !gradle/wrapper/gradle-wrapper.jar
+*.bak-*
